@@ -5,3 +5,7 @@ out/
 *.log
 .DS_Store
 video/frames/
+
+.venv-video/
+video/*.mp4
+video/*.mp3

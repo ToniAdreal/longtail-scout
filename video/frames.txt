@@ -1,0 +1,11 @@
+file 'frames/01-hero.png'
+duration 18
+file 'frames/02-table.png'
+duration 24
+file 'frames/03-detail.png'
+duration 32
+file 'frames/04-query.png'
+duration 16
+file 'frames/05-method.png'
+duration 14.544
+file 'frames/05-method.png'

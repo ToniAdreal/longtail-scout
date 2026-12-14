@@ -1,0 +1,11 @@
+LongTail Scout is an autonomous scouting agent for Solana long-tail assets. Most tools stop at the top one hundred. LongTail Scout patrols beyond CoinGecko rank one hundred, where liquidity is thin and wash trading hides.
+
+The agent loop plans a run, calls its tools, scores every asset, remembers the previous run, and reports a ranked watchlist with a full evidence trail. The tools are CoinGecko market data, GeckoTerminal DEX pool reserves, and read-only Solana RPC reads. No wallet is connected, nothing is signed, and no transaction is ever sent.
+
+Every asset is scored on three dimensions. Liquidity authenticity measures DEX depth against market cap, volume sanity, and holder dispersion. Volatility anomaly measures how unusual the price action is. Onchain activity match compares the mint's signature rate against what its market-cap tier should produce. The composite Scout Score renormalizes over available dimensions, and missing inputs yield null sub-scores instead of fabricated values.
+
+This dashboard runs on a recorded snapshot of real API responses, captured on December twelfth, twenty twenty-six: thirty assets, thirty of thirty GeckoTerminal pool lookups, thirty of thirty Solana signature activity reads. Holder concentration was rate-limited by public RPCs, so the dispersion input is honestly labeled skipped rather than invented.
+
+You can also ask the scout questions in plain language, like tokenized stocks with market cap under fifty million dollars and score above fifty. The parser shows exactly how each question was interpreted.
+
+LongTail Scout: deterministic reasoning, every number traceable to a raw upstream value, and honesty labels on everything it could not measure.

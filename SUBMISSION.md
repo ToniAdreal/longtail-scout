@@ -10,7 +10,7 @@
 
 **GitHub repo:** https://github.com/ToniAdreal/longtail-scout
 
-**Demo video:** TBD (≤3 min, public link to be added at submission)
+**Demo video:** https://github.com/ToniAdreal/longtail-scout/releases/download/v1.0.0/longtail-scout-demo.mp4 (109 s, 1920x1080, narrated)
 
 **Team X handle:** @toniadreal_lab
 
