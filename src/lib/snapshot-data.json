@@ -1,0 +1,1572 @@
+{
+  "meta": {
+    "capturedAt": "2026-12-12T10:55:20.199Z",
+    "source": "CoinGecko API (solana-ecosystem markets + coin detail), GeckoTerminal onchain API (Solana pools), Solana mainnet RPC (read-only)",
+    "assetCount": 30,
+    "notes": "Recorded live responses. Baseline memory captured at 2026-12-12T10:47:36.424Z (markets + pools pass) for round-over-round diffs. Long tail = CoinGecko rank > 100, top 30 by 24h volume. Solana activity backfilled 2026-12-12T10:59:49.947Z via public RPC fallbacks after mainnet-beta 429s on getTokenLargestAccounts."
+  },
+  "assets": [
+    {
+      "market": {
+        "id": "coinbase-wrapped-btc",
+        "symbol": "CBBTC",
+        "name": "Coinbase Wrapped BTC",
+        "image": "https://coin-images.coingecko.com/coins/images/40143/large/cbbtc.webp?1726136727",
+        "marketCapRank": null,
+        "priceUsd": 47617,
+        "marketCapUsd": 5087582263,
+        "fullyDilutedValuationUsd": 5087582263,
+        "volume24hUsd": 296265980,
+        "high24hUsd": 47758,
+        "low24hUsd": 45660,
+        "priceChange24hPct": 1.75542,
+        "priceChange7dPct": 5.4867,
+        "circulatingSupply": 106844.46312779,
+        "totalSupply": 106844.46312779,
+        "athChangePct": -62.19513,
+        "categories": [
+          "Crypto-Backed Tokens",
+          "Tokenized BTC",
+          "Wrapped-Tokens",
+          "Solana Ecosystem",
+          "Arbitrum Ecosystem",
+          "Ethereum Ecosystem",
+          "Base Ecosystem",
+          "Monad Ecosystem",
+          "Base Native",
+          "Robinhood Ecosystem"
+        ],
+        "solanaMint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 12525549.802000001,
+        "dexVolume24hUsd": 30751469.129348584,
+        "poolCount": 20,
+        "topPoolName": "cbBTC / USDC",
+        "topPoolDex": "orca"
+      },
+      "solana": {
+        "tokenSupplyUi": 3519.23852912,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 493
+      }
+    },
+    {
+      "market": {
+        "id": "wrapped-solana",
+        "symbol": "WSOL",
+        "name": "Wrapped SOL",
+        "image": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "marketCapRank": null,
+        "priceUsd": 57.95,
+        "marketCapUsd": 813406419,
+        "fullyDilutedValuationUsd": 813406419,
+        "volume24hUsd": 212632293,
+        "high24hUsd": 58.08,
+        "low24hUsd": 55.94,
+        "priceChange24hPct": 1.3047,
+        "priceChange7dPct": 0.4202,
+        "circulatingSupply": 14035631.83842314,
+        "totalSupply": 14035631.83842314,
+        "athChangePct": -80.0369,
+        "categories": [
+          "Crypto-Backed Tokens",
+          "Wrapped-Tokens",
+          "Solana Ecosystem"
+        ],
+        "solanaMint": "So11111111111111111111111111111111111111112"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 4828570455.494599,
+        "dexVolume24hUsd": 121040576.29653253,
+        "poolCount": 20,
+        "topPoolName": "MONERO / SOL",
+        "topPoolDex": "raydium-clmm"
+      },
+      "solana": {
+        "tokenSupplyUi": 0,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 3
+      }
+    },
+    {
+      "market": {
+        "id": "wrapped-bitcoin",
+        "symbol": "WBTC",
+        "name": "Wrapped Bitcoin",
+        "image": "https://coin-images.coingecko.com/coins/images/7598/large/WBTCLOGO.png?1764496367",
+        "marketCapRank": null,
+        "priceUsd": 47631,
+        "marketCapUsd": 5595718248,
+        "fullyDilutedValuationUsd": 5595718248,
+        "volume24hUsd": 142699601,
+        "high24hUsd": 47713,
+        "low24hUsd": 45738,
+        "priceChange24hPct": 1.76869,
+        "priceChange7dPct": 5.7158,
+        "circulatingSupply": 117481.12297102,
+        "totalSupply": 117481.12297102,
+        "athChangePct": -62.17736,
+        "categories": [
+          "Crypto-Backed Tokens",
+          "Tokenized BTC",
+          "BNB Chain Ecosystem",
+          "Wrapped-Tokens",
+          "Solana Ecosystem",
+          "Avalanche Ecosystem",
+          "Ethereum Ecosystem",
+          "Optimism Ecosystem",
+          "Aptos Ecosystem",
+          "Sui Ecosystem",
+          "Base Ecosystem",
+          "FTX Holdings",
+          "Tron Ecosystem",
+          "Osmosis Ecosystem",
+          "Hedera Ecosystem",
+          "Berachain Ecosystem",
+          "Telos Ecosystem",
+          "Sonic Ecosystem",
+          "Sei Network Ecosystem",
+          "World Liberty Financial Portfolio",
+          "Swellchain Ecosystem",
+          "Soneium Ecosystem",
+          "Unichain Ecosystem",
+          "Monad Ecosystem",
+          "BOB Network Ecosystem"
+        ],
+        "solanaMint": "5XZw2LKTyrfvfiskJ78AMpackRjPcyCif1WhUsPDuVqQ"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 36065760.80399999,
+        "dexVolume24hUsd": 18489.922681788597,
+        "poolCount": 20,
+        "topPoolName": "WBTC / cbBTC",
+        "topPoolDex": "orca"
+      },
+      "solana": {
+        "tokenSupplyUi": 104.82898822,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 128335
+      }
+    },
+    {
+      "market": {
+        "id": "zetachain",
+        "symbol": "ZETA",
+        "name": "ZetaChain",
+        "image": "https://coin-images.coingecko.com/coins/images/26718/large/Twitter_icon.png?1696525788",
+        "marketCapRank": 390,
+        "priceUsd": 0.02714043,
+        "marketCapUsd": 47576893,
+        "fullyDilutedValuationUsd": 56994905,
+        "volume24hUsd": 101027456,
+        "high24hUsd": 0.02856524,
+        "low24hUsd": 0.02595088,
+        "priceChange24hPct": -2.988,
+        "priceChange7dPct": 3.5614,
+        "circulatingSupply": 1752989583,
+        "totalSupply": 2100000000,
+        "athChangePct": -99.04887,
+        "categories": [
+          "Artificial Intelligence (AI)",
+          "Smart Contract Platform",
+          "BNB Chain Ecosystem",
+          "Solana Ecosystem",
+          "Layer 1 (L1)",
+          "Ethereum Ecosystem",
+          "ZetaChain Ecosystem",
+          "Cross-chain Communication",
+          "AI Applications",
+          "Binance Alpha Spotlight",
+          "Made in USA",
+          "Chain Abstraction"
+        ],
+        "solanaMint": "BdpN5F9DQwm3rFbzT3xJiCLeUbjQHUphLCKEKfYPtnaK"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 75574.96389999999,
+        "dexVolume24hUsd": 91442.71412495055,
+        "poolCount": 20,
+        "topPoolName": "ZETA / USDC",
+        "topPoolDex": "raydium-clmm"
+      },
+      "solana": {
+        "tokenSupplyUi": 1499999963.3727899,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 19345
+      }
+    },
+    {
+      "market": {
+        "id": "starknet",
+        "symbol": "STRK",
+        "name": "Starknet",
+        "image": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
+        "marketCapRank": 115,
+        "priceUsd": 0.03815303,
+        "marketCapUsd": 301632036,
+        "fullyDilutedValuationUsd": 389118974,
+        "volume24hUsd": 94503998,
+        "high24hUsd": 0.04282238,
+        "low24hUsd": 0.03887866,
+        "priceChange24hPct": -6.91946,
+        "priceChange7dPct": -2.2177,
+        "circulatingSupply": 7905846753.936412,
+        "totalSupply": 10198900000,
+        "athChangePct": -99.13557,
+        "categories": [
+          "Infrastructure",
+          "Smart Contract Platform",
+          "Solana Ecosystem",
+          "Ethereum Ecosystem",
+          "Layer 2 (L2)",
+          "Zero Knowledge (ZK)",
+          "Starknet Ecosystem",
+          "Paradigm Portfolio",
+          "Coinbase Ventures Portfolio",
+          "Rollup",
+          "Multicoin Capital Portfolio",
+          "Bitcoin Sidechains",
+          "SideChain",
+          "Alameda Research Portfolio",
+          "Pantera Capital Portfolio",
+          "GMCI Layer 2 Index",
+          "Consensys Portfolio",
+          "Sequoia Capital Portfolio",
+          "GMCI Index",
+          "Privacy Blockchain",
+          "Polychain Capital Portfolio",
+          "Quantum-Resistant",
+          "Privacy Infrastructure",
+          "Privacy"
+        ],
+        "solanaMint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 356479.6917,
+        "dexVolume24hUsd": 513221.2019706771,
+        "poolCount": 20,
+        "topPoolName": "STRK / SOL",
+        "topPoolDex": "meteora"
+      },
+      "solana": {
+        "tokenSupplyUi": 44584870.2855992,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 8312
+      }
+    },
+    {
+      "market": {
+        "id": "official-trump",
+        "symbol": "TRUMP",
+        "name": "Official Trump",
+        "image": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
+        "marketCapRank": 127,
+        "priceUsd": 0.734043,
+        "marketCapUsd": 237732952,
+        "fullyDilutedValuationUsd": 734042654,
+        "volume24hUsd": 57124065,
+        "high24hUsd": 0.763629,
+        "low24hUsd": 0.735774,
+        "priceChange24hPct": -0.92869,
+        "priceChange7dPct": -1.4327,
+        "circulatingSupply": 323868035.671502,
+        "totalSupply": 1000000000,
+        "athChangePct": -99.00035,
+        "categories": [
+          "Solana Ecosystem",
+          "Meme",
+          "Solana Meme",
+          "PolitiFi",
+          "Made in USA",
+          "Trump-Affiliated"
+        ],
+        "solanaMint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 4320145.189599999,
+        "dexVolume24hUsd": 1293525.3979267837,
+        "poolCount": 20,
+        "topPoolName": "TRUMP / USDC",
+        "topPoolDex": "meteora"
+      },
+      "solana": {
+        "tokenSupplyUi": 999998683.489891,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 2458
+      }
+    },
+    {
+      "market": {
+        "id": "pudgy-penguins",
+        "symbol": "PENGU",
+        "name": "Pudgy Penguins",
+        "image": "https://coin-images.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png?1733809110",
+        "marketCapRank": 140,
+        "priceUsd": 0.00319665,
+        "marketCapUsd": 200942833,
+        "fullyDilutedValuationUsd": 245256015,
+        "volume24hUsd": 37027681,
+        "high24hUsd": 0.00331089,
+        "low24hUsd": 0.00312232,
+        "priceChange24hPct": -0.98366,
+        "priceChange7dPct": -7.8681,
+        "circulatingSupply": 62860396090,
+        "totalSupply": 76722767453.22934,
+        "athChangePct": -95.32972,
+        "categories": [
+          "BNB Chain Ecosystem",
+          "Solana Ecosystem",
+          "Meme",
+          "Ethereum Ecosystem",
+          "Solana Meme",
+          "Hyperliquid Ecosystem",
+          "Binance HODLer Airdrops",
+          "Airdropped Tokens by NFT Projects",
+          "Abstract Ecosystem",
+          "Made in USA",
+          "HyperEVM Ecosystem",
+          "IP Meme",
+          "Robinhood Ecosystem"
+        ],
+        "solanaMint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 4163499.714100001,
+        "dexVolume24hUsd": 453743.79810227925,
+        "poolCount": 20,
+        "topPoolName": "PENGU / SOL",
+        "topPoolDex": "orca"
+      },
+      "solana": {
+        "tokenSupplyUi": 76722767453.21977,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 7339
+      }
+    },
+    {
+      "market": {
+        "id": "societe-generale-forge-eurcv",
+        "symbol": "EURCV",
+        "name": "EUR CoinVertible",
+        "image": "https://coin-images.coingecko.com/coins/images/33415/large/eurcv_%281%29.png?1701752017",
+        "marketCapRank": 149,
+        "priceUsd": 1.077,
+        "marketCapUsd": 184168903,
+        "fullyDilutedValuationUsd": 184168903,
+        "volume24hUsd": 25492787,
+        "high24hUsd": 1.083,
+        "low24hUsd": 1.077,
+        "priceChange24hPct": -0.49581,
+        "priceChange7dPct": -0.2011,
+        "circulatingSupply": 170927944.4,
+        "totalSupply": 170927944.4,
+        "athChangePct": -11.55445,
+        "categories": [
+          "Stablecoins",
+          "EUR Stablecoin",
+          "Solana Ecosystem",
+          "Ethereum Ecosystem",
+          "Stellar Ecosystem",
+          "XRP Ledger Ecosystem",
+          "Fiat-backed Stablecoin",
+          "Canton Ecosystem",
+          "MiCA-Compliant Stablecoin",
+          "Bank-Issued Stablecoin"
+        ],
+        "solanaMint": "DghpMkatCiUsofbTmid3M3kAbDTPqDwKiYHnudXeGG52"
+      },
+      "onchain": {
+        "dexLiquidityUsd": null,
+        "dexVolume24hUsd": null,
+        "poolCount": 0,
+        "topPoolName": null,
+        "topPoolDex": null
+      },
+      "solana": {
+        "tokenSupplyUi": 1597779.39,
+        "top10HolderShare": null,
+        "recentSignatureCount": 107,
+        "signatureWindowSeconds": 113597
+      }
+    },
+    {
+      "market": {
+        "id": "world-liberty-financial",
+        "symbol": "WLFI",
+        "name": "World Liberty Financial",
+        "image": "https://coin-images.coingecko.com/coins/images/50767/large/wlfi.png?1756438915",
+        "marketCapRank": 153,
+        "priceUsd": 0.0065646,
+        "marketCapUsd": 175098300,
+        "fullyDilutedValuationUsd": 634290133,
+        "volume24hUsd": 25315228,
+        "high24hUsd": 0.00690715,
+        "low24hUsd": 0.00655815,
+        "priceChange24hPct": -0.54079,
+        "priceChange7dPct": -14.5223,
+        "circulatingSupply": 26673090454,
+        "totalSupply": 96622743250.49991,
+        "athChangePct": -98.01875,
+        "categories": [
+          "BNB Chain Ecosystem",
+          "Solana Ecosystem",
+          "Ethereum Ecosystem",
+          "Stablecoin Issuer",
+          "Made in USA",
+          "Trump-Affiliated"
+        ],
+        "solanaMint": "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 53210.928000000014,
+        "dexVolume24hUsd": 5144.570545520828,
+        "poolCount": 20,
+        "topPoolName": "WLFI / SOL",
+        "topPoolDex": "meteora"
+      },
+      "solana": {
+        "tokenSupplyUi": 774152838.769565,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 58353
+      }
+    },
+    {
+      "market": {
+        "id": "apecoin",
+        "symbol": "APE",
+        "name": "ApeCoin",
+        "image": "https://coin-images.coingecko.com/coins/images/24383/large/APECOIN.png?1756551529",
+        "marketCapRank": 369,
+        "priceUsd": 0.051209,
+        "marketCapUsd": 51209117,
+        "fullyDilutedValuationUsd": 51209117,
+        "volume24hUsd": 25301664,
+        "high24hUsd": 0.055585,
+        "low24hUsd": 0.04838236,
+        "priceChange24hPct": 4.40158,
+        "priceChange7dPct": 42.8517,
+        "circulatingSupply": 1000000000,
+        "totalSupply": 1000000000,
+        "athChangePct": -99.80818,
+        "categories": [
+          "Smart Contract Platform",
+          "Gaming (GameFi)",
+          "NFT",
+          "BNB Chain Ecosystem",
+          "Solana Ecosystem",
+          "Polygon Ecosystem",
+          "Arbitrum Ecosystem",
+          "Ethereum Ecosystem",
+          "Animoca Brands Portfolio",
+          "Gaming Blockchains",
+          "Gaming Governance Token",
+          "Gaming Utility Token",
+          "Andreessen Horowitz (a16z) Portfolio",
+          "ApeChain Ecosystem",
+          "Airdropped Tokens by NFT Projects",
+          "HyperEVM Ecosystem",
+          "Coinbase 50 Index",
+          "Governance",
+          "IP Meme",
+          "Monad Ecosystem",
+          "Robinhood Ecosystem"
+        ],
+        "solanaMint": "C1MHyoTJpRTeS9AQCyspNVu2EWAYCZwmJ1jNkEArFP1f"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 204063.65999999997,
+        "dexVolume24hUsd": 20715.705847666304,
+        "poolCount": 20,
+        "topPoolName": "APE / SOL",
+        "topPoolDex": "raydium-clmm"
+      },
+      "solana": {
+        "tokenSupplyUi": 2248725.773805767,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 115917
+      }
+    },
+    {
+      "market": {
+        "id": "dogwifcoin",
+        "symbol": "WIF",
+        "name": "dogwifhat",
+        "image": "https://coin-images.coingecko.com/coins/images/33566/large/dogwifhat.jpg?1702499428",
+        "marketCapRank": 215,
+        "priceUsd": 0.112423,
+        "marketCapUsd": 112302016,
+        "fullyDilutedValuationUsd": 112302016,
+        "volume24hUsd": 22329905,
+        "high24hUsd": 0.117476,
+        "low24hUsd": 0.112266,
+        "priceChange24hPct": -2.34777,
+        "priceChange7dPct": -3.9826,
+        "circulatingSupply": 998926392,
+        "totalSupply": 998926392,
+        "athChangePct": -97.67022,
+        "categories": [
+          "Solana Ecosystem",
+          "Meme",
+          "Dog-Themed",
+          "Solana Meme",
+          "GMCI Meme Index",
+          "GMCI Index",
+          "Unichain Ecosystem"
+        ],
+        "solanaMint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 3388109.9574,
+        "dexVolume24hUsd": 263796.34258946445,
+        "poolCount": 20,
+        "topPoolName": "$WIF / SOL",
+        "topPoolDex": "raydium"
+      },
+      "solana": {
+        "tokenSupplyUi": 998836223.434312,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 15624
+      }
+    },
+    {
+      "market": {
+        "id": "re-protocol-reusd",
+        "symbol": "REUSD",
+        "name": "Re Protocol reUSD",
+        "image": "https://coin-images.coingecko.com/coins/images/66291/large/Points_Program_Group_91.png?1749676055",
+        "marketCapRank": 143,
+        "priceUsd": 1.12,
+        "marketCapUsd": 196771024,
+        "fullyDilutedValuationUsd": 196771024,
+        "volume24hUsd": 19196315,
+        "high24hUsd": 1.12,
+        "low24hUsd": 1.12,
+        "priceChange24hPct": -0.01371,
+        "priceChange7dPct": 0.0685,
+        "circulatingSupply": 176071567.30757236,
+        "totalSupply": 176071567.30757236,
+        "athChangePct": -0.09627,
+        "categories": [
+          "Stablecoins",
+          "BNB Chain Ecosystem",
+          "Solana Ecosystem",
+          "Avalanche Ecosystem",
+          "Arbitrum Ecosystem",
+          "Ethereum Ecosystem",
+          "Base Ecosystem",
+          "Ink Ecosystem",
+          "Yield-Bearing Stablecoin",
+          "Base Native"
+        ],
+        "solanaMint": "2uxaYT1fVrp6Fg2BrxQcyKSW91hefM6dG9krpbeDiirT"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 2076366.2816,
+        "dexVolume24hUsd": 117.05357316362,
+        "poolCount": 6,
+        "topPoolName": "JupUSD / reUSD",
+        "topPoolDex": "jup-lend-amm"
+      },
+      "solana": {
+        "tokenSupplyUi": 5998565.726046028,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 58829
+      }
+    },
+    {
+      "market": {
+        "id": "doodles",
+        "symbol": "DOOD",
+        "name": "Doodles",
+        "image": "https://coin-images.coingecko.com/coins/images/54399/large/dood.png?1774374789",
+        "marketCapRank": 1106,
+        "priceUsd": 0.00117482,
+        "marketCapUsd": 9163605,
+        "fullyDilutedValuationUsd": 11748212,
+        "volume24hUsd": 18730298,
+        "high24hUsd": 0.00127402,
+        "low24hUsd": 0.00101683,
+        "priceChange24hPct": 11.85923,
+        "priceChange7dPct": 21.9774,
+        "circulatingSupply": 7800000000,
+        "totalSupply": 10000000000,
+        "athChangePct": -93.30002,
+        "categories": [
+          "Entertainment",
+          "NFT",
+          "BNB Chain Ecosystem",
+          "Solana Ecosystem",
+          "Doodles LLC",
+          "Airdropped Tokens by NFT Projects",
+          "Binance Alpha Spotlight",
+          "Made in USA"
+        ],
+        "solanaMint": "DvjbEsdca43oQcw2h3HW1CT7N3x5vRcr3QrvTUHnXvgV"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 685384.6240999998,
+        "dexVolume24hUsd": 589726.6350297029,
+        "poolCount": 20,
+        "topPoolName": "DOOD / USDC",
+        "topPoolDex": "raydium"
+      },
+      "solana": {
+        "tokenSupplyUi": 9999610026.755772,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 928
+      }
+    },
+    {
+      "market": {
+        "id": "woo-network",
+        "symbol": "WOO",
+        "name": "WOO",
+        "image": "https://coin-images.coingecko.com/coins/images/12921/large/WOO_token_transparent_200x200.png?1792544663",
+        "marketCapRank": 663,
+        "priceUsd": 0.01175951,
+        "marketCapUsd": 21830263,
+        "fullyDilutedValuationUsd": 21830263,
+        "volume24hUsd": 18670188,
+        "high24hUsd": 0.01443246,
+        "low24hUsd": 0.01144217,
+        "priceChange24hPct": -12.96026,
+        "priceChange7dPct": 68.6546,
+        "circulatingSupply": 1856392804.48431,
+        "totalSupply": 1856392804.48431,
+        "athChangePct": -99.33872,
+        "categories": [
+          "Decentralized Exchange (DEX)",
+          "Exchange-based Tokens",
+          "Decentralized Finance (DeFi)",
+          "Automated Market Maker (AMM)",
+          "BNB Chain Ecosystem",
+          "Derivatives",
+          "Perpetuals",
+          "Centralized Exchange (CEX) Token",
+          "Solana Ecosystem",
+          "Avalanche Ecosystem",
+          "Polygon Ecosystem",
+          "Near Protocol Ecosystem",
+          "Fantom Ecosystem",
+          "Arbitrum Ecosystem",
+          "Ethereum Ecosystem",
+          "ZkSync Ecosystem",
+          "Mantle Ecosystem",
+          "Linea Ecosystem",
+          "Base Ecosystem",
+          "DragonFly Capital Portfolio",
+          "YZi Labs (Prev. Binance Labs) Portfolio",
+          "Base Native"
+        ],
+        "solanaMint": "Dz8VutERqbHR2aFL5A3s1Ky4dG1unJT1jUFXXPaY9ytX"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 65933.5853,
+        "dexVolume24hUsd": 0,
+        "poolCount": 3,
+        "topPoolName": "WOO / JitoSOL",
+        "topPoolDex": "raydium-clmm"
+      },
+      "solana": {
+        "tokenSupplyUi": 2559397.418241963,
+        "top10HolderShare": null,
+        "recentSignatureCount": 71,
+        "signatureWindowSeconds": 79250
+      }
+    },
+    {
+      "market": {
+        "id": "portal-2",
+        "symbol": "PORTAL",
+        "name": "Portal",
+        "image": "https://coin-images.coingecko.com/coins/images/35436/large/portal.jpeg?1708590254",
+        "marketCapRank": 786,
+        "priceUsd": 0.01881481,
+        "marketCapUsd": 16764896,
+        "fullyDilutedValuationUsd": 18814811,
+        "volume24hUsd": 16158926,
+        "high24hUsd": 0.02390007,
+        "low24hUsd": 0.01756009,
+        "priceChange24hPct": -16.54615,
+        "priceChange7dPct": 101.2829,
+        "circulatingSupply": 891047806.1636951,
+        "totalSupply": 1000000000,
+        "athChangePct": -99.43987,
+        "categories": [
+          "Gaming (GameFi)",
+          "Solana Ecosystem",
+          "Ethereum Ecosystem",
+          "Base Ecosystem",
+          "Gaming Platform"
+        ],
+        "solanaMint": "FMQjDvT1GztVxdvYgMBEde4L54fftFGx9m5GmbqeJGM5"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 30700.465699999997,
+        "dexVolume24hUsd": 0,
+        "poolCount": 4,
+        "topPoolName": "PORTAL / USDC",
+        "topPoolDex": "raydium-clmm"
+      },
+      "solana": {
+        "tokenSupplyUi": 879426.189824205,
+        "top10HolderShare": null,
+        "recentSignatureCount": 4,
+        "signatureWindowSeconds": 61515
+      }
+    },
+    {
+      "market": {
+        "id": "fight-2",
+        "symbol": "FIGHT",
+        "name": "FIGHT",
+        "image": "https://coin-images.coingecko.com/coins/images/70650/large/FIGHT_Token_Icon_200x200.png?1762972217",
+        "marketCapRank": 333,
+        "priceUsd": 0.02851659,
+        "marketCapUsd": 58459016,
+        "fullyDilutedValuationUsd": 285165932,
+        "volume24hUsd": 16036622,
+        "high24hUsd": 0.03678617,
+        "low24hUsd": 0.02898217,
+        "priceChange24hPct": -14.89461,
+        "priceChange7dPct": 56.9809,
+        "circulatingSupply": 2050000000,
+        "totalSupply": 10000000000,
+        "athChangePct": -25.56921,
+        "categories": [
+          "Sports",
+          "BNB Chain Ecosystem",
+          "Fan Token",
+          "Solana Ecosystem",
+          "Binance Alpha Spotlight",
+          "Governance",
+          "Binance Buildkey TGE"
+        ],
+        "solanaMint": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 171885.82070000004,
+        "dexVolume24hUsd": 97796.61476841901,
+        "poolCount": 20,
+        "topPoolName": "FIGHT / USDC",
+        "topPoolDex": "meteora"
+      },
+      "solana": {
+        "tokenSupplyUi": 8943605430.387781,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 12863
+      }
+    },
+    {
+      "market": {
+        "id": "jito-staked-sol",
+        "symbol": "JITOSOL",
+        "name": "Jito Staked SOL",
+        "image": "https://coin-images.coingecko.com/coins/images/28046/large/JitoSOL_Token_Logo_Green.png?1779807693",
+        "marketCapRank": null,
+        "priceUsd": 76.06,
+        "marketCapUsd": 577642210,
+        "fullyDilutedValuationUsd": 577642210,
+        "volume24hUsd": 15937002,
+        "high24hUsd": 76.28,
+        "low24hUsd": 73.59,
+        "priceChange24hPct": 1.08392,
+        "priceChange7dPct": 0.4037,
+        "circulatingSupply": 7594356.807826,
+        "totalSupply": 7594356.807826,
+        "athChangePct": -77.59725,
+        "categories": [
+          "Solana Ecosystem",
+          "Liquid Staking Tokens",
+          "Base Ecosystem",
+          "Neon Ecosystem",
+          "Liquid Staked SOL",
+          "Liquid Staking",
+          "Katana Ecosystem"
+        ],
+        "solanaMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 7934090.010799999,
+        "dexVolume24hUsd": 9355241.56180236,
+        "poolCount": 20,
+        "topPoolName": "JitoSOL / SOL",
+        "topPoolDex": "orca"
+      },
+      "solana": {
+        "tokenSupplyUi": 7594362.488824581,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 472
+      }
+    },
+    {
+      "market": {
+        "id": "bio-protocol",
+        "symbol": "BIO",
+        "name": "Bio Protocol",
+        "image": "https://coin-images.coingecko.com/coins/images/53022/large/bio.jpg?1735011002",
+        "marketCapRank": 576,
+        "priceUsd": 0.01237253,
+        "marketCapUsd": 26539438,
+        "fullyDilutedValuationUsd": 41076802,
+        "volume24hUsd": 15855356,
+        "high24hUsd": 0.01403007,
+        "low24hUsd": 0.01217256,
+        "priceChange24hPct": 1.03344,
+        "priceChange7dPct": 8.62,
+        "circulatingSupply": 2145029070.25,
+        "totalSupply": 3320000000,
+        "athChangePct": -98.60826,
+        "categories": [
+          "BNB Chain Ecosystem",
+          "Binance Launchpool",
+          "Solana Ecosystem",
+          "Ethereum Ecosystem",
+          "Base Ecosystem",
+          "Decentralized Science (DeSci)",
+          "Base Native"
+        ],
+        "solanaMint": "bioJ9JTqW62MLz7UKHU69gtKhPpGi1BQhccj2kmSvUJ"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 649311.1373000001,
+        "dexVolume24hUsd": 31750.14474775512,
+        "poolCount": 20,
+        "topPoolName": "BIO / SOL",
+        "topPoolDex": "raydium-clmm"
+      },
+      "solana": {
+        "tokenSupplyUi": 211293008.66687712,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 38499
+      }
+    },
+    {
+      "market": {
+        "id": "grass",
+        "symbol": "GRASS",
+        "name": "Grass",
+        "image": "https://coin-images.coingecko.com/coins/images/40094/large/Grass.jpg?1725697048",
+        "marketCapRank": 126,
+        "priceUsd": 0.325919,
+        "marketCapUsd": 239199252,
+        "fullyDilutedValuationUsd": 325919407,
+        "volume24hUsd": 15655232,
+        "high24hUsd": 0.33995,
+        "low24hUsd": 0.309641,
+        "priceChange24hPct": 4.67122,
+        "priceChange7dPct": 26.5506,
+        "circulatingSupply": 733921476,
+        "totalSupply": 1000000000,
+        "athChangePct": -91.62646,
+        "categories": [
+          "Artificial Intelligence (AI)",
+          "Solana Ecosystem",
+          "DePIN",
+          "Polychain Capital Portfolio",
+          "Binance Alpha Spotlight"
+        ],
+        "solanaMint": "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 413834.34369999997,
+        "dexVolume24hUsd": 231641.22765747862,
+        "poolCount": 20,
+        "topPoolName": "GRASS / SOL",
+        "topPoolDex": "orca"
+      },
+      "solana": {
+        "tokenSupplyUi": 999992305.6412579,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 13098
+      }
+    },
+    {
+      "market": {
+        "id": "wormhole-bridged-hype",
+        "symbol": "HYPE",
+        "name": "Wormhole Bridged HYPE",
+        "image": "https://coin-images.coingecko.com/coins/images/68481/large/hype.png?1755878697",
+        "marketCapRank": null,
+        "priceUsd": 59.96,
+        "marketCapUsd": 52297892,
+        "fullyDilutedValuationUsd": 52297892,
+        "volume24hUsd": 14869157,
+        "high24hUsd": 60.59,
+        "low24hUsd": 57.58,
+        "priceChange24hPct": 1.48143,
+        "priceChange7dPct": 1.2105,
+        "circulatingSupply": 872227.8902392264,
+        "totalSupply": 872227.8902392264,
+        "athChangePct": -38.79419,
+        "categories": [
+          "Solana Ecosystem",
+          "Wormhole Assets",
+          "Base Ecosystem",
+          "Bridged-Tokens",
+          "Unichain Ecosystem"
+        ],
+        "solanaMint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 6896589.5742000025,
+        "dexVolume24hUsd": 7418431.731695607,
+        "poolCount": 20,
+        "topPoolName": "HYPE / SOL",
+        "topPoolDex": "orca"
+      },
+      "solana": {
+        "tokenSupplyUi": 671268.645539334,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 1066
+      }
+    },
+    {
+      "market": {
+        "id": "punch-2",
+        "symbol": "PUNCH",
+        "name": "パンチ (Punch)",
+        "image": "https://coin-images.coingecko.com/coins/images/102171922/large/resized-custom_%281%29.jpg?1770780738",
+        "marketCapRank": 1902,
+        "priceUsd": 0.00253927,
+        "marketCapUsd": 2538460,
+        "fullyDilutedValuationUsd": 2538460,
+        "volume24hUsd": 14022560,
+        "high24hUsd": 0.00550534,
+        "low24hUsd": 0.00220868,
+        "priceChange24hPct": -48.2603,
+        "priceChange7dPct": 1317.3065,
+        "circulatingSupply": 999682327.179426,
+        "totalSupply": 999682327.179426,
+        "athChangePct": -94.76075,
+        "categories": [
+          "Solana Ecosystem",
+          "Meme",
+          "Pump.fun Ecosystem"
+        ],
+        "solanaMint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 896329.0158999999,
+        "dexVolume24hUsd": 11115492.432531677,
+        "poolCount": 20,
+        "topPoolName": "Punch / SOL",
+        "topPoolDex": "pumpswap"
+      },
+      "solana": {
+        "tokenSupplyUi": 999682114.820265,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 1385
+      }
+    },
+    {
+      "market": {
+        "id": "micron-technology-backpack-securities",
+        "symbol": "MU",
+        "name": "Micron Technology (Backpack Securities)",
+        "image": "https://coin-images.coingecko.com/coins/images/102174045/large/PNG_image.png?1782139114",
+        "marketCapRank": 1481,
+        "priceUsd": 764.21,
+        "marketCapUsd": 4685643,
+        "fullyDilutedValuationUsd": 4685643,
+        "volume24hUsd": 13773793,
+        "high24hUsd": 765.62,
+        "low24hUsd": 721.29,
+        "priceChange24hPct": 5.47349,
+        "priceChange7dPct": 4.9377,
+        "circulatingSupply": 6131.389113,
+        "totalSupply": 6131.389113,
+        "athChangePct": -38.72838,
+        "categories": [
+          "Tokenized Assets",
+          "Solana Ecosystem",
+          "Real World Assets (RWA)",
+          "Backpack Securities Ecosystem"
+        ],
+        "solanaMint": "MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 5250193.797000003,
+        "dexVolume24hUsd": 13341858.434723232,
+        "poolCount": 20,
+        "topPoolName": "MU / USDC",
+        "topPoolDex": "meteora"
+      },
+      "solana": {
+        "tokenSupplyUi": 6132.512822,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 26300
+      }
+    },
+    {
+      "market": {
+        "id": "raydium",
+        "symbol": "RAY",
+        "name": "Raydium",
+        "image": "https://coin-images.coingecko.com/coins/images/13928/large/PSigc4ie_400x400.jpg?1696513668",
+        "marketCapRank": 114,
+        "priceUsd": 1.13,
+        "marketCapUsd": 305459396,
+        "fullyDilutedValuationUsd": 627680031,
+        "volume24hUsd": 13689966,
+        "high24hUsd": 1.16,
+        "low24hUsd": 1.12,
+        "priceChange24hPct": -1.74071,
+        "priceChange7dPct": 2.8881,
+        "circulatingSupply": 270088442.858644,
+        "totalSupply": 554997242.603388,
+        "athChangePct": -93.28118,
+        "categories": [
+          "Decentralized Exchange (DEX)",
+          "Exchange-based Tokens",
+          "Decentralized Finance (DeFi)",
+          "Yield Farming",
+          "Automated Market Maker (AMM)",
+          "Perpetuals",
+          "Solana Ecosystem",
+          "Launchpad",
+          "GMCI DeFi Index",
+          "GMCI Index"
+        ],
+        "solanaMint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 11793687.229799997,
+        "dexVolume24hUsd": 1703978.244033946,
+        "poolCount": 20,
+        "topPoolName": "RAY / USDC",
+        "topPoolDex": "raydium"
+      },
+      "solana": {
+        "tokenSupplyUi": 554997242.603386,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 3385
+      }
+    },
+    {
+      "market": {
+        "id": "omnibridge-bridged-zcash-solana",
+        "symbol": "ZEC",
+        "name": "OmniBridge Bridged Zcash (Solana)",
+        "image": "https://coin-images.coingecko.com/coins/images/70472/large/zcash.png?1762156993",
+        "marketCapRank": null,
+        "priceUsd": 744.71,
+        "marketCapUsd": 78497345,
+        "fullyDilutedValuationUsd": 78497345,
+        "volume24hUsd": 13394234,
+        "high24hUsd": 748.76,
+        "low24hUsd": 690.26,
+        "priceChange24hPct": 3.15859,
+        "priceChange7dPct": -9.9008,
+        "circulatingSupply": 105407.26433337,
+        "totalSupply": 105407.26433337,
+        "athChangePct": -55.87659,
+        "categories": [
+          "Solana Ecosystem",
+          "Bridged-Tokens"
+        ],
+        "solanaMint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 8658830.755800001,
+        "dexVolume24hUsd": 12890796.774160344,
+        "poolCount": 20,
+        "topPoolName": "ZEC / SOL",
+        "topPoolDex": "orca"
+      },
+      "solana": {
+        "tokenSupplyUi": 105407.77855518,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 1175
+      }
+    },
+    {
+      "market": {
+        "id": "bonk",
+        "symbol": "BONK",
+        "name": "Bonk",
+        "image": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
+        "marketCapRank": 157,
+        "priceUsd": 0.00000189,
+        "marketCapUsd": 166199604,
+        "fullyDilutedValuationUsd": 166199604,
+        "volume24hUsd": 12572884,
+        "high24hUsd": 0.00000194,
+        "low24hUsd": 0.00000182,
+        "priceChange24hPct": 1.41335,
+        "priceChange7dPct": 6.5745,
+        "circulatingSupply": 87994253719639.61,
+        "totalSupply": 87994253719639.77,
+        "athChangePct": -96.75751,
+        "categories": [
+          "BNB Chain Ecosystem",
+          "Solana Ecosystem",
+          "Polygon Ecosystem",
+          "Meme",
+          "Arbitrum Ecosystem",
+          "Ethereum Ecosystem",
+          "Aptos Ecosystem",
+          "Dog-Themed",
+          "Solana Meme",
+          "Neon Ecosystem",
+          "GMCI Meme Index",
+          "GMCI Index",
+          "Made in USA",
+          "Unichain Ecosystem",
+          "Coinbase 50 Index",
+          "4chan-Themed"
+        ],
+        "solanaMint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 705881.8829999998,
+        "dexVolume24hUsd": 233804.51514895505,
+        "poolCount": 20,
+        "topPoolName": "Bonk / SOL",
+        "topPoolDex": "orca"
+      },
+      "solana": {
+        "tokenSupplyUi": 87994253719639.61,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 4080
+      }
+    },
+    {
+      "market": {
+        "id": "pyth-network",
+        "symbol": "PYTH",
+        "name": "Pyth Network",
+        "image": "https://coin-images.coingecko.com/coins/images/31924/large/pyth.png?1701245725",
+        "marketCapRank": 109,
+        "priceUsd": 0.04128197,
+        "marketCapUsd": 325093753,
+        "fullyDilutedValuationUsd": 412819680,
+        "volume24hUsd": 9889118,
+        "high24hUsd": 0.04289877,
+        "low24hUsd": 0.04019114,
+        "priceChange24hPct": 0.89637,
+        "priceChange7dPct": 3.4761,
+        "circulatingSupply": 7874957723.034632,
+        "totalSupply": 10000000000,
+        "athChangePct": -96.54939,
+        "categories": [
+          "Infrastructure",
+          "Decentralized Finance (DeFi)",
+          "Oracle",
+          "Analytics",
+          "Solana Ecosystem",
+          "Neon Ecosystem",
+          "Manta Network Ecosystem",
+          "Multicoin Capital Portfolio",
+          "GMCI DeFi Index",
+          "Delphi Ventures Portfolio",
+          "GMCI Index"
+        ],
+        "solanaMint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 392086.19490000006,
+        "dexVolume24hUsd": 410404.4455946435,
+        "poolCount": 20,
+        "topPoolName": "PYTH / SOL 0.25%",
+        "topPoolDex": "raydium-clmm"
+      },
+      "solana": {
+        "tokenSupplyUi": 9999957723.034632,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 5521
+      }
+    },
+    {
+      "market": {
+        "id": "chiliz",
+        "symbol": "CHZ",
+        "name": "Chiliz",
+        "image": "https://coin-images.coingecko.com/coins/images/8834/large/CHZ_Token_updated.png?1696508986",
+        "marketCapRank": 283,
+        "priceUsd": 0.00680758,
+        "marketCapUsd": 72528848,
+        "fullyDilutedValuationUsd": 72528848,
+        "volume24hUsd": 9681326,
+        "high24hUsd": 0.00699236,
+        "low24hUsd": 0.00677052,
+        "priceChange24hPct": -1.02727,
+        "priceChange7dPct": -2.5129,
+        "circulatingSupply": 10654127241,
+        "totalSupply": 10654127241,
+        "athChangePct": -99.22521,
+        "categories": [
+          "Smart Contract Platform",
+          "Sports",
+          "NFT",
+          "Solana Ecosystem",
+          "Layer 1 (L1)",
+          "Ethereum Ecosystem",
+          "Base Ecosystem",
+          "Alleged SEC Securities",
+          "Chiliz Ecosystem",
+          "YZi Labs (Prev. Binance Labs) Portfolio",
+          "Coinbase 50 Index"
+        ],
+        "solanaMint": "6eftxVbSAunVEoxUWdGhPdxg5UdsJ8Wkwy5w5YFuxouw"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 67393.6478,
+        "dexVolume24hUsd": 9.8314917903,
+        "poolCount": 5,
+        "topPoolName": "CHZ / USDC",
+        "topPoolDex": "meteora"
+      },
+      "solana": {
+        "tokenSupplyUi": 15874748.73833002,
+        "top10HolderShare": null,
+        "recentSignatureCount": 6,
+        "signatureWindowSeconds": 110340
+      }
+    },
+    {
+      "market": {
+        "id": "jito-governance-token",
+        "symbol": "JTO",
+        "name": "Jito",
+        "image": "https://coin-images.coingecko.com/coins/images/33228/large/jto.png?1701137022",
+        "marketCapRank": 255,
+        "priceUsd": 0.151301,
+        "marketCapUsd": 83564122,
+        "fullyDilutedValuationUsd": 151301000,
+        "volume24hUsd": 9434217,
+        "high24hUsd": 0.158887,
+        "low24hUsd": 0.149349,
+        "priceChange24hPct": 1.67919,
+        "priceChange7dPct": -6.448,
+        "circulatingSupply": 552303829.8,
+        "totalSupply": 1000000000,
+        "athChangePct": -97.484,
+        "categories": [
+          "Decentralized Finance (DeFi)",
+          "Solana Ecosystem",
+          "Liquid Staking Governance Tokens",
+          "Multicoin Capital Portfolio",
+          "Alameda Research Portfolio",
+          "Delphi Ventures Portfolio",
+          "Liquid Staking",
+          "Made in USA"
+        ],
+        "solanaMint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 673897.7598000001,
+        "dexVolume24hUsd": 88184.2175989165,
+        "poolCount": 20,
+        "topPoolName": "JTO / JitoSOL",
+        "topPoolDex": "orca"
+      },
+      "solana": {
+        "tokenSupplyUi": 985840276.5859053,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 21569
+      }
+    },
+    {
+      "market": {
+        "id": "virtual-protocol",
+        "symbol": "VIRTUAL",
+        "name": "Virtuals Protocol",
+        "image": "https://coin-images.coingecko.com/coins/images/34057/large/LOGOMARK.png?1708356054",
+        "marketCapRank": 154,
+        "priceUsd": 0.26016,
+        "marketCapUsd": 171285543,
+        "fullyDilutedValuationUsd": 260159821,
+        "volume24hUsd": 8566062,
+        "high24hUsd": 0.268473,
+        "low24hUsd": 0.2556,
+        "priceChange24hPct": -0.5356,
+        "priceChange7dPct": -3.3578,
+        "circulatingSupply": 658385841.8252224,
+        "totalSupply": 1000000000,
+        "athChangePct": -94.86359,
+        "categories": [
+          "Artificial Intelligence (AI)",
+          "Solana Ecosystem",
+          "Launchpad",
+          "Ethereum Ecosystem",
+          "Base Ecosystem",
+          "AI Agents",
+          "Virtuals Protocol Ecosystem",
+          "AI Agent Launchpad",
+          "Binance Alpha Spotlight",
+          "AI Framework",
+          "Robotics",
+          "Base Native",
+          "Arc Ecosystem",
+          "Robinhood Ecosystem"
+        ],
+        "solanaMint": "3iQL8BFS2vE7mww4ehAqQHAsbmRNCrPxizWAT2Zfyr9y"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 100357468.51569998,
+        "dexVolume24hUsd": 28578.608387348148,
+        "poolCount": 20,
+        "topPoolName": "VIRTUAL / SOL",
+        "topPoolDex": "meteora"
+      },
+      "solana": {
+        "tokenSupplyUi": 31732209.856359486,
+        "top10HolderShare": null,
+        "recentSignatureCount": 805,
+        "signatureWindowSeconds": 124872
+      }
+    },
+    {
+      "market": {
+        "id": "spacex-backpack-securities",
+        "symbol": "SPCX",
+        "name": "SpaceX (Backpack Securities)",
+        "image": "https://coin-images.coingecko.com/coins/images/102173747/large/HbrI04tM_400x400.jpg?1781237061",
+        "marketCapRank": 830,
+        "priceUsd": 144.7,
+        "marketCapUsd": 15161628,
+        "fullyDilutedValuationUsd": 15161628,
+        "volume24hUsd": 8384317,
+        "high24hUsd": 144.92,
+        "low24hUsd": 136.79,
+        "priceChange24hPct": 4.52059,
+        "priceChange7dPct": 10.3264,
+        "circulatingSupply": 104779.742093,
+        "totalSupply": 104779.742093,
+        "athChangePct": -35.36841,
+        "categories": [
+          "Tokenized Assets",
+          "Solana Ecosystem",
+          "Tokenized Stocks",
+          "Real World Assets (RWA)",
+          "Backpack Securities Ecosystem"
+        ],
+        "solanaMint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb"
+      },
+      "onchain": {
+        "dexLiquidityUsd": 6510621.6563,
+        "dexVolume24hUsd": 9421073.319487177,
+        "poolCount": 20,
+        "topPoolName": "SPCX / USDC",
+        "topPoolDex": "raydium-clmm"
+      },
+      "solana": {
+        "tokenSupplyUi": 104779.737445,
+        "top10HolderShare": null,
+        "recentSignatureCount": 1000,
+        "signatureWindowSeconds": 676
+      }
+    }
+  ],
+  "previousMemory": {
+    "capturedAt": "2026-12-12T10:47:36.424Z",
+    "byAssetId": {
+      "coinbase-wrapped-btc": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 12525549.802000001,
+        "volume24hUsd": 296265980,
+        "flags": []
+      },
+      "wrapped-solana": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 4828570455.494599,
+        "volume24hUsd": 212632293,
+        "flags": []
+      },
+      "wrapped-bitcoin": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 36065760.80399999,
+        "volume24hUsd": 142699601,
+        "flags": []
+      },
+      "zetachain": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 75574.96389999999,
+        "volume24hUsd": 101027456,
+        "flags": []
+      },
+      "starknet": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 356479.6917,
+        "volume24hUsd": 94503998,
+        "flags": []
+      },
+      "official-trump": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 4320145.189599999,
+        "volume24hUsd": 57124065,
+        "flags": []
+      },
+      "pudgy-penguins": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 4163499.714100001,
+        "volume24hUsd": 37027681,
+        "flags": []
+      },
+      "societe-generale-forge-eurcv": {
+        "scoutScore": null,
+        "dexLiquidityUsd": null,
+        "volume24hUsd": 25492787,
+        "flags": []
+      },
+      "world-liberty-financial": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 53210.928000000014,
+        "volume24hUsd": 25315228,
+        "flags": []
+      },
+      "apecoin": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 204063.65999999997,
+        "volume24hUsd": 25301664,
+        "flags": []
+      },
+      "dogwifcoin": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 3388109.9574,
+        "volume24hUsd": 22329905,
+        "flags": []
+      },
+      "re-protocol-reusd": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 2076366.2816,
+        "volume24hUsd": 19196315,
+        "flags": []
+      },
+      "doodles": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 685384.6240999998,
+        "volume24hUsd": 18730298,
+        "flags": []
+      },
+      "woo-network": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 65933.5853,
+        "volume24hUsd": 18670188,
+        "flags": []
+      },
+      "portal-2": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 30700.465699999997,
+        "volume24hUsd": 16158926,
+        "flags": []
+      },
+      "fight-2": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 171885.82070000004,
+        "volume24hUsd": 16036622,
+        "flags": []
+      },
+      "jito-staked-sol": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 7934090.010799999,
+        "volume24hUsd": 15937002,
+        "flags": []
+      },
+      "bio-protocol": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 649311.1373000001,
+        "volume24hUsd": 15855356,
+        "flags": []
+      },
+      "grass": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 413834.34369999997,
+        "volume24hUsd": 15655232,
+        "flags": []
+      },
+      "wormhole-bridged-hype": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 6896589.5742000025,
+        "volume24hUsd": 14869157,
+        "flags": []
+      },
+      "punch-2": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 896329.0158999999,
+        "volume24hUsd": 14022560,
+        "flags": []
+      },
+      "micron-technology-backpack-securities": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 5250193.797000003,
+        "volume24hUsd": 13773793,
+        "flags": []
+      },
+      "raydium": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 11793687.229799997,
+        "volume24hUsd": 13689966,
+        "flags": []
+      },
+      "omnibridge-bridged-zcash-solana": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 8658830.755800001,
+        "volume24hUsd": 13394234,
+        "flags": []
+      },
+      "bonk": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 705881.8829999998,
+        "volume24hUsd": 12572884,
+        "flags": []
+      },
+      "pyth-network": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 392086.19490000006,
+        "volume24hUsd": 9889118,
+        "flags": []
+      },
+      "chiliz": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 67393.6478,
+        "volume24hUsd": 9681326,
+        "flags": []
+      },
+      "jito-governance-token": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 673897.7598000001,
+        "volume24hUsd": 9434217,
+        "flags": []
+      },
+      "virtual-protocol": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 100357468.51569998,
+        "volume24hUsd": 8566062,
+        "flags": []
+      },
+      "spacex-backpack-securities": {
+        "scoutScore": null,
+        "dexLiquidityUsd": 6510621.6563,
+        "volume24hUsd": 8384317,
+        "flags": []
+      }
+    }
+  }
+}
